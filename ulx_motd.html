@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>British Army RP — MOTD</title>
+<meta name="color-scheme" content="dark light">
+<style>
+  :root{
+    --bg:#0b1220; --panel:#121a2b; --muted:#8ea5c0; --text:#e9f0fb;
+    --accent:#5aa0ff; --accent-2:#00c18f; --danger:#ff6b6b; --ok:#93d36c;
+    --card:#0f1524; --border:#1b2740; --gold:#f2c94c;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font:16px/1.45 system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1100px;margin:28px auto;padding:0 16px}
+  .hero{display:flex;gap:18px;align-items:center;justify-content:space-between;background:linear-gradient(135deg,#0e1630 0%,#101a38 50%,#0b1220 100%);border:1px solid var(--border);border-radius:14px;padding:20px 22px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+  .badge{display:inline-flex;align-items:center;gap:8px;background:rgba(90,160,255,.12);border:1px solid rgba(90,160,255,.25);padding:6px 10px;border-radius:999px;color:#cfe2ff;font-weight:600}
+  .title{margin:6px 0 2px;font-size:28px;letter-spacing:.2px}
+  .subtitle{margin:0;color:var(--muted)}
+  .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px;margin-top:18px}
+  .card{grid-column:span 12;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:18px}
+  @media(min-width:900px){
+    .col-6{grid-column:span 6}
+    .col-4{grid-column:span 4}
+    .col-8{grid-column:span 8}
+  }
+  h2{margin:0 0 10px;font-size:20px;border-left:4px solid var(--accent);padding-left:10px}
+  ul{padding-left:18px;margin:10px 0}
+  li{margin:6px 0}
+  .k{display:inline-block;background:#0b162b;border:1px solid #25406e;border-bottom-color:#172a4c;color:#cfe2ff;border-radius:6px;padding:2px 8px;font-weight:700;box-shadow:inset 0 -2px 0 rgba(0,0,0,.25)}
+  .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:10px;border:1px solid var(--border);background:#0e1b33;color:var(--text);text-decoration:none;font-weight:600}
+  .btn.primary{background:linear-gradient(180deg,#2a63c9,#1e51a7);border-color:#224b95}
+  .btn.success{background:linear-gradient(180deg,#19b37c,#0e8f61);border-color:#0e7e56}
+  .note{font-size:14px;color:var(--muted)}
+  .list-bad li{list-style:'⛔ ';padding-left:6px}
+  .list-ok li{list-style:'✅ ';padding-left:6px}
+  .two-col{columns:2;column-gap:24px}
+  .pill{display:inline-block;padding:4px 8px;border-radius:999px;background:#0e1a2f;border:1px solid var(--border);font-size:12px;color:var(--muted);margin-right:6px}
+  .footer{opacity:.8;text-align:center;margin:18px 0 8px;color:var(--muted);font-size:13px}
+  .flag{width:26px;height:26px;border-radius:6px;display:inline-block;background:linear-gradient(#012169 0 40%,#fff 40% 60%,#C8102E 60% 100%);box-shadow:inset 0 0 0 2px rgba(255,255,255,.07)}
+  .em{color:var(--gold);font-weight:700}
+  .rule-num{display:inline-block;min-width:1.8em;text-align:center;background:#182642;border:1px solid var(--border);border-radius:6px;margin-right:8px}
+  .stack{display:flex;flex-direction:column;gap:10px}
+  .small{font-size:13px}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <div>
+        <span class="badge"><span class="flag"></span> British Army RP</span>
+        <h1 class="title">Welcome to <span class="em">British Army RP</span></h1>
+        <p class="subtitle">Read the rules, keybinds and comms before you deploy.</p>
+        <div class="btns">
+          <a class="btn primary" href="#rules">View Rules</a>
+          <a class="btn" href="#comms">Comms & Radio</a>
+          <a class="btn success" href="#links">Discord / Connect</a>
+        </div>
+      </div>
+      <div class="note">
+        <div><span class="pill">Server:</span> <strong>ba-rp.example.net</strong></div>
+        <div><span class="pill">IP:</span> <strong>123.45.67.89:27015</strong></div>
+        <div><span class="pill">Workshop:</span> <a href="#" target="_blank">Collection Link</a></div>
+      </div>
+    </section>
+
+    <section id="rules" class="grid">
+      <div class="card col-8">
+        <h2>Server Rules</h2>
+        <div class="stack">
+          <div><span class="rule-num">1</span> No RDM/VDM, no prop abuse, no combat logging.</div>
+          <div><span class="rule-num">2</span> Follow the chain of command; obey staff at all times.</div>
+          <div><span class="rule-num">3</span> No hate speech, slurs, discrimination, or harassment.</div>
+          <div><span class="rule-num">4</span> Use appropriate comms; no mic spam or soundboards.</div>
+          <div><span class="rule-num">5</span> No exploiting, cheating, or client-side scripts.</div>
+          <div><span class="rule-num">6</span> Raids/ops must have valid RP reason; follow FearRP/NLR.</div>
+          <div><span class="rule-num">7</span> Respect base boundaries and training areas.</div>
+          <div><span class="rule-num">8</span> Do not impersonate staff or restricted roles.</div>
+        </div>
+        <p class="note small">Punishments escalate at staff discretion. Ignorance of the rules is not an excuse.</p>
+      </div>
+
+      <div class="card col-4">
+        <h2>Quick Info</h2>
+        <ul class="list-ok">
+          <li>Recruit is the default starting role.</li>
+          <li>Use <span class="k">!job</span> or F4 to change jobs when permitted.</li>
+          <li>Follow your regiment SOP.</li>
+          <li>Need help? Use <span class="k">@</span> to contact staff.</li>
+        </ul>
+        <ul class="list-bad">
+          <li>No spawn camping or training disruption.</li>
+          <li>No IRL trading / advertising.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="comms" class="grid">
+      <div class="card col-6">
+        <h2>Comms & Radio</h2>
+        <ul>
+          <li>In-game proximity voice: <span class="k">V</span> (default)</li>
+          <li>Radio PTT (example): <span class="k">T</span> (primary), <span class="k">R</span> (secondary)</li>
+          <li>Stay on your faction frequency; do not leak comms.</li>
+          <li>Use proper radio etiquette: “<em>Callsign</em>, this is <em>Callsign</em>, over.”</li>
+        </ul>
+        <p class="note small">If you use aRadio/Realistic Radio, staff will pin the official frequencies in Discord.</p>
+      </div>
+      <div class="card col-6">
+        <h2>Keybinds & Basics</h2>
+        <ul>
+          <li>Open menu: <span class="k">F4</span></li>
+          <li>Job rules: read your job description in F4.</li>
+          <li>Hands/Keys/Pocket only unless your job provides weapons.</li>
+          <li>ULX menu (staff): <span class="k">!menu</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="grid" id="roles">
+      <div class="card col-12">
+        <h2>Regiments / Roles</h2>
+        <div class="two-col">
+          <ul>
+            <li><strong>Infantry:</strong> Private → Sergeant → Lieutenant → Captain → Major</li>
+            <li><strong>Engineer Corps:</strong> Private → Sergeant → Lieutenant → Captain → Major</li>
+            <li><strong>Specialists:</strong> Sniper, Medic</li>
+          </ul>
+          <ul>
+            <li><strong>SAS (WL):</strong> Operator → Captain</li>
+            <li><strong>RAF:</strong> Pilot Officer → Flight Lieutenant → Squadron Leader → Wing Commander</li>
+            <li><strong>Military Police (WL):</strong> Constable → Sergeant → Lieutenant</li>
+          </ul>
+        </div>
+        <p class="note small">WL = Billy’s Whitelist. Ask an officer if you need training or approval to progress.</p>
+      </div>
+    </section>
+
+    <section class="grid" id="links">
+      <div class="card col-8">
+        <h2>Community Links</h2>
+        <ul>
+          <li>Discord: <a href="https://discord.gg/yourinvite" target="_blank">discord.gg/yourinvite</a></li>
+          <li>Forums/Appeals: <a href="https://example.com" target="_blank">example.com</a></li>
+          <li>Workshop Collection: <a href="#" target="_blank">Steam Workshop</a></li>
+        </ul>
+        <p class="note">Need staff? Use <span class="k">@</span> in chat or open a ticket in Discord.</p>
+      </div>
+      <div class="card col-4">
+        <h2>Server Status</h2>
+        <ul>
+          <li>Region: EU</li>
+          <li>Tickrate: 66</li>
+          <li>Restarts: 06:00 & 18:00 UTC</li>
+        </ul>
+      </div>
+    </section>
+
+    <p class="footer">© British Army RP — Be respectful. Play fair. Have fun.</p>
+  </div>
+</body>
+</html>
